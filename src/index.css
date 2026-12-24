@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-linen: #f7f4ec;
+  --color-linen-deep: #ebe5d6;
+  --color-walnut: #2c2017;
+  --color-walnut-muted: #5c4b3c;
+  --color-felt: #266b43;
+  --color-felt-dark: #1c5032;
+  --color-brass: #b8872f;
+  --color-brass-light: #d7ad53;
+  --color-vermilion: #c24b35;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #dde3da;
+    color: #2c2017;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+
+  button {
+    font-family: inherit;
+  }
+
+  button:focus-visible {
+    outline: 2px solid #b8872f;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.scorecard-surface {
+  background: rgba(247, 244, 236, 0.94);
+  border: 1px solid rgba(44, 32, 23, 0.16);
+  box-shadow: 0 10px 28px rgba(34, 25, 16, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.scorecard-dark {
+  background: rgba(38, 29, 21, 0.92);
+  border: 1px solid rgba(215, 173, 83, 0.35);
+  box-shadow: 0 10px 28px rgba(20, 14, 9, 0.28);
+}
+
+.hero-numeral {
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
